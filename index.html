@@ -1,0 +1,842 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KRITHICK ROSHINI U S| Digital Marketing Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --dark: #172321;
+    --green: #b9d477;
+    --cream: #f5f3ed;
+    --white: #ffffff;
+    --grey: #727c77;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: var(--cream);
+    color: var(--dark);
+    overflow-x: hidden;
+}
+
+/* NAVIGATION */
+
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(23,35,33,0.94);
+    backdrop-filter: blur(12px);
+    color: white;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: var(--green);
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+nav ul a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+nav ul a:hover {
+    color: var(--green);
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 100vh;
+    background: var(--dark);
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 130px 10% 80px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    border: 1px solid #b9d47740;
+    border-radius: 50%;
+    right: -100px;
+    top: 100px;
+    box-shadow: 0 0 0 60px #b9d4770c,
+                0 0 0 120px #b9d47708;
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 60px;
+    width: 100%;
+    position: relative;
+    z-index: 2;
+}
+
+.tagline {
+    color: var(--green);
+    letter-spacing: 4px;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 6vw, 76px);
+    line-height: 1.1;
+    margin: 25px 0;
+}
+
+.hero h1 span {
+    color: var(--green);
+    font-family: Georgia, serif;
+    font-style: italic;
+}
+
+.hero p {
+    color: #c2cbc5;
+    line-height: 1.9;
+    max-width: 550px;
+}
+
+.buttons {
+    margin-top: 30px;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 14px 24px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.primary {
+    background: var(--green);
+    color: var(--dark);
+}
+
+.secondary {
+    border: 1px solid #ffffff70;
+    color: white;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+}
+
+.profile {
+    position: relative;
+    max-width: 350px;
+    justify-self: center;
+}
+
+.profile img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    object-position: center 20%;
+    border: 10px solid white;
+    border-radius: 180px 180px 20px 20px;
+}
+
+.profile::after {
+    content: "";
+    position: absolute;
+    inset: 20px -20px -20px 20px;
+    border: 1px solid var(--green);
+    z-index: -1;
+}
+
+/* MOVING TEXT */
+
+.moving-text {
+    background: var(--green);
+    color: var(--dark);
+    overflow: hidden;
+    padding: 17px 0;
+    white-space: nowrap;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.moving-text div {
+    display: inline-block;
+    animation: move 25s linear infinite;
+}
+
+.moving-text span {
+    padding: 0 30px;
+}
+
+@keyframes move {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+}
+
+/* COMMON SECTION */
+
+section {
+    padding: 100px 10%;
+}
+
+.section-label {
+    color: #71856b;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+section h2 {
+    font-size: clamp(32px, 4vw, 48px);
+    margin: 15px 0 30px;
+}
+
+section h2 span {
+    font-family: Georgia, serif;
+    font-style: italic;
+}
+
+/* ABOUT */
+
+.about {
+    display: grid;
+    grid-template-columns: 0.7fr 1.3fr;
+    gap: 60px;
+}
+
+.about-content {
+    font-size: 19px;
+    line-height: 1.9;
+    color: var(--grey);
+}
+
+.about-content strong {
+    color: var(--dark);
+}
+
+/* WHY HIRE ME */
+
+.why {
+    background: #e7eade;
+}
+
+.why-content {
+    max-width: 850px;
+    font-size: 25px;
+    line-height: 1.7;
+    font-family: Georgia, serif;
+}
+
+.why-content strong {
+    color: #58744d;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* SKILLS */
+
+.skills {
+    background: white;
+}
+
+.skill-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.skill-card {
+    background: var(--cream);
+    padding: 30px;
+    border: 1px solid #e4e6df;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px #17232115;
+}
+
+.skill-card h3 {
+    margin-bottom: 15px;
+}
+
+.skill-card p {
+    color: var(--grey);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* EXPERIENCE */
+
+.experience {
+    background: var(--dark);
+    color: white;
+}
+
+.experience-item {
+    padding: 30px 0;
+    border-top: 1px solid #ffffff30;
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 30px;
+}
+
+.experience-item h3 {
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.experience-item p,
+.experience-item li {
+    color: #bdc7c0;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.experience-item ul {
+    padding-left: 18px;
+}
+
+.date {
+    color: var(--green);
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* PROJECT */
+
+.project-card {
+    background: white;
+    padding: 40px;
+    border-left: 4px solid var(--green);
+    box-shadow: 0 10px 35px #1723210d;
+}
+
+.project-card p {
+    color: var(--grey);
+    line-height: 1.9;
+}
+
+/* EDUCATION */
+
+.education {
+    background: #e7eade;
+}
+
+.edu-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.edu-card {
+    background: white;
+    padding: 30px;
+}
+
+.edu-card p {
+    padding: 12px 0;
+    border-bottom: 1px solid #eeeeea;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* CONTACT */
+
+.contact {
+    background: var(--dark);
+    color: white;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+
+.contact p {
+    color: #bdc7c0;
+    margin: 15px 0;
+}
+
+.contact-details div {
+    padding: 17px 0;
+    border-bottom: 1px solid #ffffff30;
+}
+
+.contact-details span {
+    display: block;
+    color: var(--green);
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+}
+
+.contact-details a {
+    color: white;
+    text-decoration: none;
+}
+
+/* ANIMATION */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: all 0.8s ease;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+footer {
+    background: #0c1412;
+    color: #aab5ae;
+    text-align: center;
+    padding: 25px;
+    font-size: 12px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width: 800px) {
+    nav ul {
+        display: none;
+    }
+
+    .hero-content,
+    .about,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .profile {
+        max-width: 280px;
+    }
+
+    .skill-grid,
+    .edu-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .experience-item {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    section {
+        padding: 70px 7%;
+    }
+}
+
+@media(prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        scroll-behavior: auto !important;
+        transition: none !important;
+    }
+    .reveal {
+        opacity: 1;
+        transform: none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">KRITHICK ROSHINI<span>.</span></div>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#why">Why Me</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+
+<header class="hero">
+    <div class="hero-content">
+
+        <div>
+            <div class="tagline">
+                Digital Marketing | SEO | Creative Design
+            </div>
+
+            <h1>
+                Curious Mind.<br>
+                <span>Digital Impact.</span>
+            </h1>
+
+            <p>
+                A creative and detail-oriented graduate with
+                hands-on experience in off-page SEO and Canva design.
+                Passionate about building digital visibility,
+                creating engaging content and continuously learning
+                new marketing strategies.
+            </p>
+
+            <div class="buttons">
+                <a href="#skills" class="btn primary">
+                    Explore My Skills ↗
+                </a>
+
+                <a href="resume.pdf" class="btn secondary" target="_blank">
+                    View Resume ↗
+                </a>
+            </div>
+        </div>
+
+        <div class="profile">
+            <img src="profile-photo.jpg" alt="Professional Profile Photo">
+        </div>
+
+    </div>
+</header>
+
+<div class="moving-text">
+    <div>
+        <span>OFF-PAGE SEO ✳</span>
+        <span>LINK BUILDING ✳</span>
+        <span>CANVA DESIGN ✳</span>
+        <span>CREATIVE THINKING ✳</span>
+        <span>CONTINUOUS LEARNING ✳</span>
+        <span>OFF-PAGE SEO ✳</span>
+        <span>LINK BUILDING ✳</span>
+        <span>CANVA DESIGN ✳</span>
+        <span>CREATIVE THINKING ✳</span>
+        <span>CONTINUOUS LEARNING ✳</span>
+    </div>
+</div>
+
+<!-- ABOUT -->
+
+<section id="about" class="reveal">
+    <div class="about">
+        <div>
+            <div class="section-label">01 / ABOUT ME</div>
+            <h2>A journey of <span>discovery.</span></h2>
+        </div>
+
+        <div class="about-content">
+            I began my professional journey in
+            <strong>software testing</strong>, where I developed
+            analytical thinking, accuracy and attention to detail.
+
+            Through my experience, I discovered that my interests
+            and long-term career goals aligned more closely with
+            <strong>digital marketing</strong>.
+
+            Today, I am focused on building my career in this field,
+            exploring new strategies and turning every learning
+            opportunity into practical work.
+        </div>
+    </div>
+</section>
+
+<!-- WHY HIRE ME -->
+
+<section id="why" class="why reveal">
+    <div class="section-label">02 / WHY SHOULD YOU HIRE ME?</div>
+
+    <h2>More than skills, <span>a mindset.</span></h2>
+
+    <div class="why-content">
+        I bring together
+        <strong>practical SEO experience, creative execution
+        and an analytical mindset.</strong>
+        I am adaptable, eager to learn and ready to turn
+        new knowledge into meaningful contributions.
+    </div>
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills" class="skills">
+    <div class="section-label">03 / MY EXPERTISE</div>
+    <h2>Skills & <span>capabilities.</span></h2>
+
+    <div class="skill-grid">
+
+        <div class="skill-card reveal">
+            <h3>Digital Marketing</h3>
+            <p>
+                Off-page SEO, link-building support,
+                directory submissions, social bookmarking,
+                profile creation and Canva design.
+            </p>
+        </div>
+
+        <div class="skill-card reveal">
+            <h3>Software Testing</h3>
+            <p>
+                Manual testing, SDLC, STLC, test case creation,
+                defect reporting, Black Box and White Box testing,
+                Agile methodology.
+            </p>
+        </div>
+
+        <div class="skill-card reveal">
+            <h3>Technical Skills</h3>
+            <p>
+                SQL, Java, HTML, CSS, JavaScript,
+                Python, MySQL and basic SQL joins.
+            </p>
+        </div>
+
+        <div class="skill-card reveal">
+            <h3>Professional Skills</h3>
+            <p>
+                Analytical thinking, problem-solving,
+                adaptability, time management
+                and attention to detail.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- EXPERIENCE -->
+
+<section id="experience" class="experience">
+    <div class="section-label">04 / PROFESSIONAL EXPERIENCE</div>
+    <h2>My professional <span>journey.</span></h2>
+
+    <div class="experience-item reveal">
+        <div class="date">SEP 2026 – DEC 2026</div>
+
+        <div>
+            <h3>Digital Marketing Intern</h3>
+            <p>Thistle Media | Bangalore</p>
+            <ul>
+                <li>Worked on off-page SEO activities to improve website visibility.</li>
+                <li>Supported link-building through directory submissions,
+                    social bookmarking and profile creation.</li>
+                <li>Designed social media creatives and marketing materials using Canva.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="experience-item reveal">
+        <div class="date">JAN 2025 – APR 2025</div>
+
+        <div>
+            <h3>Software Testing Intern</h3>
+            <p>MMM Solutions | Coimbatore</p>
+            <ul>
+                <li>Gained practical exposure to the software testing lifecycle.</li>
+                <li>Created and executed test cases based on requirements.</li>
+                <li>Performed manual testing and documented defects.</li>
+                <li>Collaborated with development teams to verify fixes.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="experience-item reveal">
+        <div class="date">MAY 2023 – JUN 2023</div>
+
+        <div>
+            <h3>Web Application Development</h3>
+            <p>In-plant Training</p>
+            <ul>
+                <li>Worked on front-end development.</li>
+                <li>Supported back-end development using MySQL.</li>
+                <li>Project: Student Result Management System.</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- PROJECT -->
+
+<section id="projects" class="reveal">
+    <div class="section-label">05 / ACADEMIC PROJECT</div>
+    <h2>Featured <span>project.</span></h2>
+
+    <div class="project-card">
+        <h3>AYUCARE</h3>
+
+        <p>
+            Bridging modern technology and traditional wellness
+            in disease detection and Ayurvedic medicine recommendation.
+
+            Developed a system integrating machine learning techniques
+            with traditional Ayurvedic knowledge for holistic disease
+            management. Implemented symptom-based disease prediction
+            using supervised learning algorithms.
+        </p>
+
+        <br>
+
+        <strong>Technologies:</strong>
+        HTML | CSS | JavaScript | Python
+    </div>
+</section>
+
+<!-- EDUCATION -->
+
+<section class="education reveal">
+    <div class="section-label">06 / EDUCATION & CERTIFICATIONS</div>
+    <h2>Learning never <span>stops.</span></h2>
+
+    <div class="edu-grid">
+
+        <div class="edu-card">
+            <h3>Education</h3>
+
+            <p>
+                <strong>Bachelor of Computer Application</strong><br>
+                PSGR Krishnammal College for Women<br>
+                2021 – 2024
+            </p>
+
+            <p>
+                <strong>HSC</strong><br>
+                Vidya Nethrra Matric Higher Secondary School<br>
+                2020 – 2021
+            </p>
+
+            <p>
+                <strong>SSLC</strong><br>
+                Vidya Nethrra Matric Higher Secondary School<br>
+                2018 – 2019
+            </p>
+        </div>
+
+        <div class="edu-card">
+            <h3>Certifications</h3>
+
+            <p>Software Testing – QSpiders</p>
+            <p>Soft Skills Development – NPTEL Elite Certificate</p>
+            <p>AWS Cloud Technical Essentials – Coursera</p>
+            <p>Building Modern Python Applications on AWS – Coursera</p>
+            <p>MySQL – AWS DynamoDB Fundamentals – Coursera</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact" class="contact">
+    <div class="contact-grid">
+
+        <div>
+            <div class="section-label">07 / CONTACT</div>
+            <h2>Let's create something <span>meaningful.</span></h2>
+
+            <p>
+                I am interested in digital marketing opportunities
+                and look forward to learning, contributing and
+                growing with a team.
+            </p>
+
+            <div class="buttons">
+                <a href="mailto:krithickroshini2@gmail.com"
+                   class="btn primary">
+                    Contact Me ↗
+                </a>
+
+                <a href="resume.pdf"
+                   target="_blank"
+                   class="btn secondary">
+                    Download Resume ↓
+                </a>
+            </div>
+        </div>
+
+        <div class="contact-details">
+
+            <div>
+                <span>NAME</span>
+                KRITHICK ROSHINI U S
+            </div>
+
+            <div>
+                <span>EMAIL</span>
+                <a href="mailto:krithickroshini2@gmail.com">
+                    krithickroshini2@gmail.com
+                </a>
+            </div>
+
+            <div>
+                <span>PHONE</span>
+                <a href="tel:+91 6381007785">
+                    +91 6381007785
+                </a>
+            </div>
+
+            <div>
+                <span>LOCATION</span>
+                UDUMALPET, INDIA
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2026 YOUR Krithickroshini | Digital Marketing Portfolio
+</footer>
+
+<script>
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("show");
+            observer.unobserve(entry.target);
+        }
+    });
+}, { threshold: 0.12 });
+
+document.querySelectorAll(".reveal").forEach(element => {
+    observer.observe(element);
+});
+</script>
+
+</body>
+</html>
